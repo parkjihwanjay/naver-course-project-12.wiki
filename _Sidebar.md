@@ -14,7 +14,7 @@
 ## 🗓 회고&스크럼
 
 ## 🛎 회의 & 수업
-
+- [💬  5월 15일 : 프로젝트 주제 정하기](https://github.com/parkjihwanjay/naver-course-project-12/wiki/%F0%9F%92%AC--5%EC%9B%94-15%EC%9D%BC-%ED%9A%8C%EC%9D%98-:-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A3%BC%EC%A0%9C-%EC%A0%95%ED%95%98%EA%B8%B0)
 ## 📝 참고 문서
 
 ## 💻 Study
