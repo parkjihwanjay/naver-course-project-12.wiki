@@ -20,3 +20,4 @@
 
 ## 💻 Study
 - [Next.js Prerender에 대해 by 박지환](https://www.notion.so/Next-js-9fd319f8500e4b22b7dbcb92fece78f5)
+- [Next.js tutorial 정리 by 정성원](https://www.notion.so/3416f80d8a014238a0d77bd1a15f2a04?v=632a7ab4888e466d8ecde6e30e24e643)
