@@ -10,7 +10,9 @@
 - [기술스택](https://github.com/parkjihwanjay/naver-course-project-12/wiki/%F0%9F%8F%85-%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D)
 
 ## 🙋‍♂️ 중간발표
-- [중간 발표](https://docs.google.com/presentation/d/1tsRtrBUjCGTs3WiFZh7PKzscECfPiM0Y1_16Zf3y1F0/edit#slide=id.p)
+- [중간 발표 ppt](https://docs.google.com/presentation/d/1tsRtrBUjCGTs3WiFZh7PKzscECfPiM0Y1_16Zf3y1F0/edit#slide=id.p)
+- [중간 발표준비](https://github.com/parkjihwanjay/naver-course-project-12/wiki/%EC%A4%91%EA%B0%84-%EB%B0%9C%ED%91%9C-%EC%A4%80%EB%B9%84)
+
 
 ## 🌎 Database 설계
 
