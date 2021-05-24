@@ -17,7 +17,7 @@
 ## 🛎 회의
 - [💬  5월 15일 : 프로젝트 주제 정하기](https://github.com/parkjihwanjay/naver-course-project-12/wiki/%F0%9F%92%AC--5%EC%9B%94-15%EC%9D%BC-%ED%9A%8C%EC%9D%98-:-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A3%BC%EC%A0%9C-%EC%A0%95%ED%95%98%EA%B8%B0)
 - [💬  5월 18일 : 프로젝트 세팅하기](https://github.com/parkjihwanjay/naver-course-project-12/wiki/%F0%9F%92%AC-5%EC%9B%94-18%EC%9D%BC-:-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%B8%ED%8C%85%ED%95%98%EA%B8%B0)
-- [💬  5월 24일 : 발표 준비하기]  (https://github.com/parkjihwanjay/naver-course-project-12/wiki/%F0%9F%92%AC-5%EC%9B%94-24%EC%9D%BC-:-%EB%B0%9C%ED%91%9C-%EC%A4%80%EB%B9%84%ED%95%98%EA%B8%B0)
+- [💬  5월 24일 : 발표 준비하기](https://github.com/parkjihwanjay/naver-course-project-12/wiki/%F0%9F%92%AC-5%EC%9B%94-24%EC%9D%BC-:-%EB%B0%9C%ED%91%9C-%EC%A4%80%EB%B9%84%ED%95%98%EA%B8%B0)
 ## 📝 참고 문서
 
 ## 💻 Study
