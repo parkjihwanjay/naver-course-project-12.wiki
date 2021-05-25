@@ -11,7 +11,7 @@
 
 ## 🙋‍♂️ 중간발표
 - [중간 발표 ppt](https://docs.google.com/presentation/d/1tsRtrBUjCGTs3WiFZh7PKzscECfPiM0Y1_16Zf3y1F0/edit#slide=id.p)
-- [중간 발표준비](https://github.com/parkjihwanjay/naver-course-project-12/wiki/%EC%A4%91%EA%B0%84-%EB%B0%9C%ED%91%9C-%EC%A4%80%EB%B9%84)
+- [중간 발표준비](https://github.com/parkjihwanjay/naver-course-project-12/discussions/9)
 
 
 ## 🌎 Database 설계
