@@ -7,7 +7,7 @@
 - 수정 요청을 한 마지막 리뷰어가 머지를 진행한다.
 
 # branch 전략 규칙
-- master, dev, feature 브랜치를 사용합니다.
+- master, dev, feature, docs 브랜치를 사용합니다.
 - default branch는 dev 브랜치
 - dev branch는 반드시 PR만 한다.(모든 작업은 feature 따서 진행하기!)
 - dev 기반으로 브랜치를 따서 작업하고 브랜치명은 feature/#이슈번호/(front or back)-short-summary 규칙을 따른다  
