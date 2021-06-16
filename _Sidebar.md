@@ -15,6 +15,7 @@
 
 
 ## 🌎 Database 설계
+- [DB 설계](https://github.com/parkjihwanjay/naver-course-project-12/wiki/DB-%EC%84%A4%EA%B3%84)
 
 ## 🎊 Component 설계
 
